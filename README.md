@@ -1,5 +1,3 @@
-# XECO-OS
-
 
 # XECO OS 24.04 LTS
 
