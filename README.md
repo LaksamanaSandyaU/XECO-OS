@@ -6,8 +6,7 @@
 Sistem operasi hasil remastering Ubuntu 24.04 menggunakan Cubic.
 
 ## Download ISO
-[Download XECO OS](https://drive.google.com/open?id=1qwfco1uzyb5DtaFVKDmB9AkRa4wkBAZ2&usp=drive_copy
-https://drive.google.com/open?id=1Xkjs8gi4jx5krMwsEMIe0wzZGMhFP9A-&usp=drive_copy)
+[Download XECO OS](https://drive.google.com/drive/folders/10E07zh10EZ2-gV8gRw_Rs2Y1yhmO_uGo?usp=sharing))
 
 ## Fitur
 - Wallpaper XECO
